@@ -1,0 +1,40 @@
+body{
+    background-color:#85aae1; 
+    background-image: none;
+    background-image: url(image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contenor{
+    background-color: rgba(0, 255, 255, 0.285);
+    /* justify-content: center; */
+    text-align: center;
+    
+}
+#aman{
+    text-align: center;
+    background-color: rgba(127, 255, 212, 0.24);
+    padding: 100px;
+    margin: 200px;
+    border-radius: 10px;
+    width: 200px;
+    height: 300px; 
+
+
+}
+input{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+button{
+    background-color: green;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+
+
+
